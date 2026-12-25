@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bana 3 · Den ”andliga” resan</title>
+  <link rel="stylesheet" href="game.css">
+  <link rel="stylesheet" href="bana-2.css">
+  <link rel="stylesheet" href="bana-3.css">
+  <script type="module" src="bana-3.js"></script>
+</head>
+<body>
+  <main class="timeline-test station-test">
+    <div class="station-scenery" aria-hidden="true"></div>
+    <div class="station-dock" aria-hidden="true"></div>
+    <div class="station-connection" aria-hidden="true" hidden>
+      <i></i>
+    </div>
+    <div class="station-runner" aria-hidden="true">
+      <img src="jessika-kartfigur.png" alt="">
+      <span class="card selected station-held" hidden></span>
+    </div>
+    <section class="timeline-panel station-board" aria-labelledby="station-question">
+      <p class="station-counter" id="station-counter"></p>
+      <h1 id="station-question" tabindex="-1"></h1>
+      <p>Välj de 2 korten som hör ihop. Det är endast 2 som gör det. Skriv hur de hör ihop!</p>
+      <div id="station-cards" class="station-cards" aria-label="Kort att välja mellan"></div>
+      <div class="station-pair" id="station-pair" aria-label="Valt kortpar">
+        <span class="slot"></span><b aria-hidden="true">+</b><span class="slot"></span>
+      </div>
+      <label>Hur hör korten ihop?
+        <textarea id="station-answer" rows="5"></textarea>
+      </label>
+      <button id="ready" disabled>Klar</button>
+      <p id="station-status" role="status" hidden></p>
+    </section>
+    <footer class="test-only"><button id="restart">Börja om</button></footer>
+  </main>
+</body>
+</html>

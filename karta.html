@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Världskarta · Den ”andliga” resan</title>
+  <link rel="stylesheet" href="game.css">
+  <link rel="stylesheet" href="karta.css">
+  <script type="module" src="karta.js"></script>
+</head>
+<body>
+  <main class="map-test">
+    <header class="map-toolbar">
+      <h1>Världskarta</h1>
+      <p id="map-status" role="status">Jessika står vid START.</p>
+    </header>
+    <div class="map-board">
+      <img class="map-art" src="karta-bakgrund.png"
+        alt="En slingrande väg från START via fyra banor till slottet.">
+      <img class="map-token" src="jessika-kartfigur.png" alt="">
+    </div>
+    <div class="map-toolbar test-only">
+      <button id="advance">Gå till bana 1</button>
+      <button id="reset">Tillbaka till START</button>
+    </div>
+  </main>
+</body>
+</html>

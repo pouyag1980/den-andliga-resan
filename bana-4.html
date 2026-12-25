@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bana 4 · Skrivstugan</title>
+  <link rel="stylesheet" href="game.css">
+  <link rel="stylesheet" href="bana-4.css">
+  <script type="module" src="bana-4.js"></script>
+</head>
+<body>
+  <main class="writing-test">
+    <header class="writing-header">
+      <h1>Skrivstugan</h1>
+      <button id="restart" class="test-only">Börja om</button>
+    </header>
+    <div class="writing-cabin">
+      <section class="panel writing-sheet" aria-labelledby="question">
+        <p id="question-number" class="question-number"></p>
+        <h2 id="question" tabindex="-1"></h2>
+        <label for="answer">Ditt svar</label>
+        <p id="answer-instruction" class="answer-instruction">Skriv så utförligt du kan.</p>
+        <textarea id="answer" rows="8" aria-describedby="answer-instruction"></textarea>
+        <p>Använd skrivstödet om du vill.</p>
+        <button id="continue">Nästa</button>
+        <p id="finished" role="status" hidden>Bana 4 klar.</p>
+      </section>
+      <aside class="panel writing-help" aria-labelledby="help-title">
+        <h2 id="help-title">Skrivstöd</h2>
+        <dl>
+          <div><dt>Förklara</dt><dd>Skriv så detaljerad du kan!</dd></div>
+          <div><dt>Ge exempel</dt><dd>T ex fakta från häftet.</dd></div>
+          <div><dt>Visa samband</dt><dd>Förklara hur saker hänger ihop.</dd></div>
+          <div><dt>Resonera</dt><dd>Visa flera perspektiv eller konsekvenser.</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </main>
+  <dialog id="confirmation" aria-labelledby="confirm-title" aria-describedby="confirm-detail">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-detail">Du kan inte gå tillbaka och ändra ditt svar.</p>
+    <form method="dialog" class="actions">
+      <button value="stay" autofocus>Ändra svar</button>
+      <button value="go">Fortsätt</button>
+    </form>
+  </dialog>
+</body>
+</html>

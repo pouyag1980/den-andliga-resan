@@ -1,0 +1,59 @@
+:root{font:18px/1.45 system-ui,sans-serif;color:#14202b;background:#092d45;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0}
+#game{max-width:1180px;margin:auto;padding:16px;min-height:100vh}
+img,canvas{image-rendering:pixelated}
+button,input,textarea{font:inherit}
+button{cursor:pointer;background:#c8eff6;color:#102b40;border:3px solid #14202b;border-radius:4px;padding:.45rem .8rem;font-weight:700}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:4px solid #3184d6;outline-offset:3px}
+.timer{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;background:#101b49;color:white;padding:.45rem 1rem;margin-bottom:12px;border:3px solid #050819}
+.timer time{font:700 1.35rem ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.game-level{display:block;width:100%;height:calc(100dvh - 95px);border:0}
+.level-intro:not([hidden]){display:grid;grid-template-columns:minmax(105px,185px) minmax(0,1fr);gap:clamp(.85rem,3vw,2.2rem);align-items:center;color:#172030;max-width:854px;margin:2rem auto}
+.level-intro img{display:block;width:min(100%,176px);margin:auto}
+.level-intro ul{padding-left:1.35rem}
+.level-intro li+li{margin-top:.55rem}
+@media(max-width:470px){.level-intro:not([hidden]){grid-template-columns:1fr}.level-intro img{max-height:142px;width:auto;max-width:100%}}
+.in-game .test-only{display:none}
+.panel,dialog{background:#fff4d3;border:4px solid #231b23;border-radius:8px;padding:clamp(12px,2.4vw,25px)}
+.map-panel{position:relative;box-shadow:0 6px 0 #071a2c;overflow:hidden}
+.map-panel h1{padding-right:3rem}
+.task-hero{position:absolute;z-index:2;right:10px;top:3px;width:54px;height:60px;object-fit:contain;pointer-events:none}
+.home{display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:18px}
+.end-screen{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(230px,1fr);align-items:center;gap:18px}
+.hero,.end{width:100%;display:block}
+.end{max-height:88vh;object-fit:contain}
+.end-unlock #unlock-error:not(:empty){margin:.65rem 0 0}
+.end-unlock #unlock-error:empty{margin:0}
+@media(max-width:680px){.end-screen{grid-template-columns:1fr;align-content:start}.end-unlock{grid-row:1}}
+label{display:grid;gap:.2rem;margin:.75rem 0}
+input,textarea{padding:.5rem;background:white;color:#14202b;border:2px solid #413646;border-radius:4px;width:100%}
+textarea{min-height:7em;resize:vertical;field-sizing:content}
+h1,h2,p{margin:0 0 .65rem}
+.actions{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}
+.map{position:relative}
+.map>img{width:100%;display:block}
+.walker{position:absolute;width:8%;height:auto;transform:translate(-50%,-92%);pointer-events:none;transition:left .2s linear,top .2s linear}
+.scene{position:relative}
+canvas{display:block;width:100%;height:auto;background:#fff2ce;border:4px solid #14172c}
+.question{position:absolute;inset:1rem 5% auto;max-height:90%;overflow:auto}
+.choices{display:grid;gap:.4rem}
+.choices button{text-align:left}
+.timeline-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;align-items:center}
+.date{text-align:center;background:#ffd36b;padding:.25rem;font-weight:bold}
+.slot,.card{overflow-wrap:anywhere;line-height:1.2;padding:.35rem;min-height:3.4rem}
+.slot{background:#fffaf0;border-style:dashed}
+.card{background:#fff8e4}
+.selected{outline:4px solid #1672b9;outline-offset:1px;background:#d4f4ff}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.cards .card,.timeline-grid .slot{aspect-ratio:1}
+.board{display:grid;grid-template-columns:2.6fr 1fr;gap:20px;align-items:start}
+.station .cards{grid-template-columns:repeat(5,minmax(0,1fr));margin-bottom:1rem}
+.pair{display:flex;gap:.7rem;align-items:center;margin-bottom:1rem}
+.pair span{border:2px dashed #7b654b;padding:.5rem;min-width:5rem;min-height:2.8rem}
+.cabin{background:repeating-linear-gradient(#a56a3e 0 24px,#774c2b 24px 28px);padding:18px;border:4px solid #452512}
+dialog{max-width:480px}
+dialog::backdrop{background:#0009}
+@media(max-width:730px){.home,.board{grid-template-columns:1fr}.question{position:static}.station .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.walker{transition:none}}

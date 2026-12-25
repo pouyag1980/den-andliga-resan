@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bana 1 · Den ”andliga” resan</title>
+  <link rel="stylesheet" href="game.css">
+  <link rel="stylesheet" href="bana-1.css">
+  <script type="module" src="bana-1.js"></script>
+</head>
+<body>
+  <main class="level-test">
+    <section id="practice-intro" class="panel level-intro" aria-labelledby="practice-title">
+      <img src="jessika-v-tecken-8bit.png" alt="">
+      <div>
+        <h1 id="practice-title">Bana 1</h1>
+        <ul>
+          <li>Jessika går själv. Tryck ↑ för att hoppa över stenar. Håll ned ↓ under grenarna.</li>
+          <li>Svara på 14 frågor. Välj ett svar eller skriv med egna ord.</li>
+          <li>Vid en krock fortsätter du från frågan du senast svarade på.</li>
+        </ul>
+        <button id="begin">Starta banan</button>
+      </div>
+    </section>
+    <div id="course-panel" hidden>
+    <h1>Bana 1</h1>
+    <section class="level-stage" aria-label="Jessikas väg">
+      <canvas width="400" height="238" tabindex="-1" aria-label="Jessika går längs stranden och möter frågefigurer"></canvas>
+      <div id="overlay" class="level-overlay"></div>
+    </section>
+    <p id="level-status" role="status">Svara på frågorna längs vägen.</p>
+    <p>Jessika går själv. ↑ Hoppa över stenar. Håll ned ↓ under grenarna.</p>
+    <div class="actions">
+      <button id="jump" disabled>↑ Hoppa</button>
+      <button id="duck" disabled>↓ Ducka</button>
+    </div>
+    </div>
+  </main>
+</body>
+</html>

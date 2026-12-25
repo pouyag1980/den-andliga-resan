@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bana 2 · Den ”andliga” resan</title>
+  <link rel="stylesheet" href="game.css">
+  <link rel="stylesheet" href="bana-2.css">
+  <script type="module" src="bana-2.js"></script>
+</head>
+<body>
+  <main class="timeline-test">
+    <header class="timeline-heading"><h1>Bana 2</h1><p>Placera två kort vid varje tid. Klicka på ett kort och sedan på en ruta.</p></header>
+    <div class="timeline-layout">
+      <section class="timeline-panel" aria-label="Tidslinjen">
+        <div class="timeline-jessika" aria-hidden="true">
+          <img src="jessika-kartfigur.png" alt="">
+          <span class="card selected timeline-held" hidden></span>
+        </div>
+        <div class="timeline-grid" id="timeline-grid"></div>
+      </section>
+      <section class="timeline-panel timeline-bank" aria-labelledby="bank-heading">
+        <h2 id="bank-heading">Kort</h2>
+        <div class="cards" id="bank"></div>
+        <button id="ready" disabled>Klar</button>
+      </section>
+    </div>
+    <footer class="timeline-heading"><p id="status" role="status">0 av 8 kort placerade</p><button id="restart" class="test-only">Börja om</button></footer>
+  </main>
+  <dialog id="confirmation">
+    <p>Vill du gå vidare?</p>
+    <form class="actions" method="dialog">
+      <button value="stay" autofocus>Ändra svar</button>
+      <button value="go">Fortsätt</button>
+    </form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Molnspelet · Den ”andliga” resan</title>
+  <link rel="stylesheet" href="game.css">
+  <link rel="stylesheet" href="molnspelet.css">
+  <script type="module" src="molnspelet.js"></script>
+</head>
+<body>
+  <main class="cloud-test">
+    <h1>Molnspelet</h1>
+    <div class="cloud-frame">
+      <header class="cloud-hud">
+        <span>Höjd <strong id="height">0</strong></span>
+        <span>Rekord <strong id="record">0</strong></span>
+        <span class="test-only">Tid kvar <strong id="clock">02:17</strong></span>
+      </header>
+      <div class="cloud-field">
+        <canvas width="480" height="270" aria-label="Jessika studsar mellan moln över ett slott"></canvas>
+        <div class="cloud-overlay" id="cloud-overlay">
+          <div class="panel">
+            <p id="cloud-status">Pricka nästa moln. Landa i ballongen på höjd 67.</p>
+            <button id="start">Starta testet</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="actions cloud-controls">
+      <button id="left" aria-label="Vänster" disabled>←</button>
+      <button id="right" aria-label="Höger" disabled>→</button>
+      <span>Tryck ← eller → för att flytta Jessika ett steg.</span>
+    </div>
+  </main>
+</body>
+</html>
