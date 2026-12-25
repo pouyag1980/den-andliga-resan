@@ -2,6 +2,10 @@
 
 Ett digitalt prov i religion som jag skapade med hjälp av Codex. Eleverna följer Jessika genom fyra provbanor med begreppsfrågor, en tidslinje, kortpar och fritextsvar. Äventyret avslutas med molnspelet och ballong 67.
 
+## Se spelet på 30 sekunder
+
+https://github.com/user-attachments/assets/1c09fae7-e875-472f-b7f7-5c2fdecb29d7
+
 ## Spela lokalt
 
 Kör `node server.mjs` med Node.js 22 eller senare. Öppna [http://127.0.0.1:4173](http://127.0.0.1:4173/) och använd ett påhittat elevnamn. Provtiden är 45 minuter.
